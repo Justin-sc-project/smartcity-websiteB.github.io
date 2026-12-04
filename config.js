@@ -152,11 +152,11 @@ footer: {
       },
       {
         title: "Step 4 – Performance Evaluation and 360° Visualization",
-        bullets: [
-          { text: "Compare rendering statistics with soft shadows enabled and disabled." },
-          { text: "Evaluate the trade-off between rendering complexity and visual quality." },
-          { text: "Configure Unity Recorder to produce a 360° video at 4096 × 2048 resolution and 30 FPS." }
-        ],
+       bullets: [
+  { text: "Compare FPS, frame time, and triangle counts with soft shadows enabled and disabled." },
+  { text: "Evaluate the trade-off between rendering performance and visual realism." },
+  { text: "Produce a 360° video using Unity Recorder at 4096 × 2048 resolution and 30 FPS." }
+],
         image: "assets/img/image5.jpg"
       }
     ]
@@ -165,29 +165,30 @@ footer: {
 	results: {
   title: "Results & Potential Improvements",
   subtitle:
-    "Comparison of Unity rendering statistics with soft shadows enabled and disabled to evaluate rendering complexity and visual quality.",
+    "Comparison of Unity rendering performance with soft shadows enabled and disabled to evaluate the trade-off between frame rate and visual quality.",
 
   charts: {
     left: {
       title: "Before Optimization - Soft Shadows",
       src: "assets/img/image6.jpg",
-      alt: "Unity rendering statistics with soft shadows enabled, showing 14.0 million triangles."
+      alt: "Unity rendering statistics with soft shadows enabled, showing 298.2 FPS, 3.4 ms frame time, and 8.9 million triangles."
     },
     right: {
       title: "After Optimization - Shadows Disabled",
       src: "assets/img/image7.jpg",
-      alt: "Unity rendering statistics with shadows disabled, showing 9.1 million triangles."
+      alt: "Unity rendering statistics with shadows disabled, showing 340.8 FPS, 2.9 ms frame time, and 8.9 million triangles."
     }
   },
 
   discussionTitle: "Discussion",
   discussionBullets: [
-    "Disabling shadows reduced the recorded triangle count from 14.0M to 9.1M, a reduction of 35%.",
-    "Disabling shadows reduced the visual realism of the railway environment.",
-    "Soft shadows were retained in the final configuration to maintain better visual quality.",
-    "Different screen resolutions and inactive Play Mode limit the reliability of the performance comparison.",
-    "The railway environment demonstrates scripted train movement rather than validated railway operations.",
-    "Future improvements could include Level of Detail (LOD) models and Unity Profiler analysis to reduce rendering complexity while maintaining visual quality."
+    "Disabling shadows increased the observed frame rate from 298.2 FPS to 340.8 FPS, an improvement of 14.29%.",
+    "Frame time decreased from 3.4 ms to 2.9 ms, representing a reduction of approximately 14.71%.",
+    "The triangle count remained unchanged at 8.9 million, indicating that the performance improvement occurred without reducing the scene geometry.",
+    "Disabling shadows reduced visual realism by removing shading cues from the railway environment.",
+    "Soft shadows were retained in the final configuration because the original frame rate was already high and visual quality was prioritized.",
+    "Rendering performance is hardware-dependent, and scripted train movement does not represent validated railway operations.",
+    "Future improvements could include Level of Detail (LOD) models and Unity Profiler analysis to further optimize rendering performance."
   ]
 },
 
