@@ -27,22 +27,22 @@ window.SITE_CONFIG = {
       "Academic Project · Educational Use Only · Not Official City Work"
   },
 
-  theme: {
-    heroBg: "#111111",
-    heroText: "#ffffff",
-    pageBg: "#f8fafc",
-    accent: "#7c3aed"
-  },
+ theme: {
+  heroBg: "#0B2545",
+  heroText: "#FFFFFF",
+  pageBg: "#F8FAFC",
+  accent: "#0D9488"
+},
 
-  dividers: {
-    dividerBg: "#f9f9f9",
-    dividerText: "#ffffff"
-  },
+dividers: {
+  dividerBg: "#163B59",
+  dividerText: "#FFFFFF"
+},
 
-  footer: {
-	  footerBg: "#111111",
-	  footerText: "#ffffff",
-	  footerBorder: "#222222",
+footer: {
+  footerBg: "#0B2545",
+  footerText: "#CBD5E1",
+  footerBorder: "#0D9488",
 	
 	  homeLinkText: "RoadwayVR",
 	
