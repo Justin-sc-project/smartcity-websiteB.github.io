@@ -12,8 +12,8 @@ window.SITE_CONFIG = {
     // updated tagline text (big pill)
     tagline: "Course Project: Smart Cities and Communities",
 
-    studentName: "Yohan Mohammadi",
-    program: "Program / Department",
+    studentName: "Justin Tang， Yihang Qin, Haider Ladha",
+    program: "BTech Automation Engineering Technology",
     university: "McMaster University, Canada",
     email: "your.email@example.com"
   },
@@ -58,12 +58,12 @@ window.SITE_CONFIG = {
 
   intro: {
     projectTitleLabel: "Project Title",
-    projectTitle: "Development of Digital Twin of a Railway Corridor Using Unity Game Engine and SUMO Traffic Simulation",
+    projectTitle: "Oshawa GO Railway Environment and 360° Visualization",
     heroVideo: "assets/video/video.mp4",
     heroVideoPoster: "",
     heroVideoAlt: "Autoplay preview video (academic project)",
     videoCaption:
-      "Autoplay preview (≈20 seconds): raw video → Traffic Simulation → Blender → Unity → Results"
+      "Autoplay preview (≈20 seconds): final scene with train"
   },
 
   caseStudy: {
@@ -71,50 +71,50 @@ window.SITE_CONFIG = {
 
     backgroundTitle: "Background",
     backgroundBullets: [
-			"Global freight rail is growing and remains strategically important.",
-			"Rail carries about 18% of EU inland freight, 36% in the U.S., and 27% in India.",
-			"Road dominates many freight systems, so rail often receives less attention.",
-			"In Canada, rail accounted for 10.5% of international merchandise trade value in 2024."
-    ],
+  	"Study area: Oshawa GO Station, 915 Bloor Street West, Oshawa.",
+  	"Development of 13 contemporary railway and environmental assets.",
+  	"Integration of 3D models with supplied terrain and railway tracks.",
+  	"Use of Unity for train animation and immersive 360° visualization."
+],
 
     problemTitle: "Problem Statement",
-    problemBullets: [
-			"Railway operations are hard to assess.",
-			"3D asset creation is time-consuming.",
-			"2D models lack immersion.",
-			"Results are difficult to communicate."
-    ],
+	problemBullets: [
+  	"Ensuring geometry, materials, and textures transfer correctly into Unity.",
+  	"Maintaining realistic asset placement and railway alignment.",
+  	"Achieving compatible movement between the leading vehicle and matching coach.",
+  	"Balancing rendering complexity with visual quality."
+	],
 
     objectivesTitle: "Project Objectives",
     objectivesBullets: [
-			"Simulate train scheduling, signaling, and capacity in SUMO.",
-			"Create 3D digital assets using generative AI and blender.",
-			"Create 3D rail environment and VR video in Unity.",
-			"Present results in different styles through KPIs, figures, and a showcase website."
-    ]
+  "Prepare 13 reusable contemporary railway and environmental assets.",
+  "Assemble the railway environment and demonstrate train and coach movement.",
+  "Evaluate rendering performance and produce a 360° visualization.",
+  "Communicate the project methodology and findings through a web showcase."
+]
   },
 
   overview: {
     title: "Methodology",
     steps: [
       {
-        title: "Step 1: Train Scheduling and Signaling (SUMO Simulation)",
-				text: "Build the rail network and test routing, signaling, and timetables.",
+        title: "Study Area",
+				text: "Defined the Oshawa GO Station study boundary and planned the placement of 13 railway and environmental assets.",
         image: "assets/img/image2.jpg"
       },
       {
-				title: "Step 2: Digital Twin Assets Developement (Blender)",
-				text: "Create a 3D railway assets using generative AI and blender.",
+				title: "Methodology 1 – Asset Preparation",
+				text: "Developed, textured, and remeshed the leading passenger vehicle (A01) for Unity integration.",
         image: "assets/img/image3.jpg"
       },
       {
-				title: "Step 3: Immersive VR Visualization (Unity)",
-				text: "Create a 3D railway scene and produce a VR 360-degree video.",
+				title: "Methodology 2 – Unity Assembly",
+				text: "Assembled the railway environment in Unity. Train movement was implemented using 43 waypoints.",
         image: "assets/img/image4.jpg"
       },
       {
-				title: "Step 4: Results & Communication (Figures + Showcase Website)",
-				text: "Summarize results using figures, KPIs, and the showcase website.",
+				title: "Methodology 3 – Performance and 360° Output",
+				text: "Compared shadow configurations and configured Unity Recorder to capture a stereoscopic 360° video",
         image: "assets/img/image5.jpg"
       }
     ]
@@ -124,38 +124,38 @@ window.SITE_CONFIG = {
     title: "Methodology Steps (Demo Modules)",
     modules: [
       {
-        title: "Module 1: Train Scheduling & Signaling (SUMO)",
+        title: "Step 1 – Study Area and Layout Planning",
         bullets: [
-				  { text: "Build a simulated rail network in SUMO with train routing and maximum operating speed." },
-          { text: "Design fixed-block rail signals and define station stops along the corridor." },
-          { text: "Configure timetable, scheduled departures, running time, dwell time, and headway." }
+				  { text: "Select the Oshawa GO Station corridor as the study area." },
+          { text: "Define the study boundary using the supplied terrain and railway tracks." },
+          { text: "Plan the placement of 13 railway and environmental assets." }
         ],
         image: "assets/img/image2.jpg"
       },
       {
-        title: "Module 2: Digital Twin Assets Developement (Blender)",
+        title: "Step 2 – 3D Asset Preparation",
         bullets: [
-          { text: "Generative AI: use Meshy.ai tool to develop different assets." },
-          { text: "From generative AI to belnder." },
-          { text: "Preprocessing assets in Blender ." }
+          { text: "Develop reusable 3D assets using AI-assisted modelling tools and Blender." },
+          { text: "Apply textures and materials to achieve a realistic appearance." },
+          { text: "Optimize mesh geometry and prepare the assets for Unity integration." }
         ],
         image: "assets/img/image3.jpg"
       },
       {
-        title: "Module 3: Immersive VR Visualization (Unity)",
+        title: "Step 3 – Unity Assembly and Animation)",
         bullets: [
-				  { text: "Develop a 3D railway environment including stations, buildings, trees, and rolling stock." },
-          { text: "Configure visualization fundamentals: lighting, camera position, time of day, and scene composition." },
-          { text: "Produce a VR 360-degree video output for immersive presentation and portfolio use." }
+				  { text: "Import and position the prepared assets within the Unity railway environment." },
+          { text: "Correct material assignments and verify asset alignment." },
+          { text: "Animate the passenger train and matching coach along a predefined route of 43 waypoints." }
         ],
         image: "assets/img/image4.jpg"
       },
       {
-        title: "Module 4: Results & Communication",
+        title: "Step 4 – Performance Evaluation and 360° Visualization",
         bullets: [
-          { text: "Dashboard or plot set: KPI cards, bar charts, and/or time series." },
-          { text: "Scenario story: what changed, what improved, and what tradeoffs appeared." },
-          { text: "Limitations + next steps: what data would strengthen confidence." }
+          { text: "Compare rendering statistics with soft shadows enabled and disabled." },
+          { text: "Evaluate the trade-off between rendering complexity and visual quality." },
+          { text: "Configure Unity Recorder to produce a 360° video at 4096 × 2048 resolution and 30 FPS." }
         ],
         image: "assets/img/image5.jpg"
       }
@@ -163,41 +163,53 @@ window.SITE_CONFIG = {
   },
 
 	results: {
-			title: "Results & Potential Improvements",
-			subtitle:
-				"Train schedule simulation outputs across two scenarios showing arrivals, departures, and dwell time across four stations. Results are for educational purposes only.",
+  title: "Results & Potential Improvements",
+  subtitle:
+    "Comparison of Unity rendering statistics with soft shadows enabled and disabled to evaluate rendering complexity and visual quality.",
 
-			charts: {
-				left: {
-					title: "Scenario 1 — Train Schedule: Arrivals, Departures & Dwell Time",
-					src: "assets/img/image6.jpg",
-					alt: "Scenario 1 train schedule chart showing arrivals and departures across S1 to S4"
-				},
-				right: {
-					title: "Scenario 2 — Train Schedule: Arrivals, Departures & Dwell Time",
-					src: "assets/img/image7.jpg",
-					alt: "Scenario 2 train schedule chart showing arrivals and departures across S1 to S4"
-				}
-			},
+  charts: {
+    left: {
+      title: "Before Optimization - Soft Shadows",
+      src: "assets/img/image6.jpg",
+      alt: "Unity rendering statistics with soft shadows enabled, showing 14.0 million triangles."
+    },
+    right: {
+      title: "After Optimization - Shadows Disabled",
+      src: "assets/img/image7.jpg",
+      alt: "Unity rendering statistics with shadows disabled, showing 9.1 million triangles."
+    }
+  },
 
-			discussionTitle: "Discussion",
-			discussionBullets: [
-				"Scenario 1 provides a stable baseline timetable with consistent station dwell and smooth train progression.",
-				"Scenario 2 applies a delay at S2, which then propagates to downstream stations.",
-				"Delay effects grow across frequency levels, with major increases in arrival and departure times at S3 and S4.",
-				"S1 is only slightly affected, while downstream stations absorb most of the disruption.",
-				"This demonstrates the importance of recovery time, dwell management, and operational control in rail scheduling."
-			]
-		},
+  discussionTitle: "Discussion",
+  discussionBullets: [
+    "Disabling shadows reduced the recorded triangle count from 14.0M to 9.1M, a reduction of 35%.",
+    "Disabling shadows reduced the visual realism of the railway environment.",
+    "Soft shadows were retained in the final configuration to maintain better visual quality.",
+    "Different screen resolutions and inactive Play Mode limit the reliability of the performance comparison.",
+    "The railway environment demonstrates scripted train movement rather than validated railway operations.",
+    "Future improvements could include Level of Detail (LOD) models and Unity Profiler analysis to reduce rendering complexity while maintaining visual quality."
+  ]
+},
 
   team: {
     title: "Team & Acknowledgments",
     subtitle:
       "This section clarifies academic context, roles, tools, and sources. Clear attribution improves credibility and shows ethical data handling.",
 
-    members: [
-      { name: "Your Name", role: "Rail Scheduling & Signaling + Digital Twin I, Immersive VR Visualization + Results & Communication" }
-    ],
+members: [
+  {
+    name: "Justin Tang",
+    role: "3D Asset Development, Railway Asset Integration, Train Animation, and 360° Video Production"
+  },
+  {
+    name: "Yihang Qin",
+    role: "3D Asset Development, Station and Building Integration, Unity Environment Assembly, and Technical Documentation"
+  },
+  {
+    name: "Haider Ladha",
+    role: "Environmental Asset Development, Material and Texture Correction, Scene Assembly, and Technical Documentation"
+  }
+],
 
     acknowledgments: [
       "Workshop: Railway Engineering",
@@ -207,6 +219,6 @@ window.SITE_CONFIG = {
     ],
 
     repoLabel: "Project Repository",
-    repoUrl: "https://github.com/USERNAME/REPO"
+    repoUrl: "https://justin-sc-project.github.io/smartcity-websiteB.github.io/"
   }
 };
