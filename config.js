@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
     // updated tagline text (big pill)
     tagline: "Course Project: Smart Cities and Communities",
 
-    studentName: "Justin Tang， Yihang Qin, Haider Ladha",
+    studentName: "Justin Tang, Yihang Qin, Haider Ladha",
     program: "BTech Automation Engineering Technology",
     university: "McMaster University, Canada",
     email: "your.email@example.com"
@@ -142,7 +142,7 @@ footer: {
         image: "assets/img/image3.jpg"
       },
       {
-        title: "Step 3 – Unity Assembly and Animation)",
+        title: "Step 3 – Unity Assembly and Animation",
         bullets: [
 				  { text: "Import and position the prepared assets within the Unity railway environment." },
           { text: "Correct material assignments and verify asset alignment." },
